@@ -1,0 +1,7 @@
+numpy==2.4.3
+scipy==1.15.3
+rasterio==1.4.3
+pyproj==3.7.2
+scikit-learn==1.8.0
+torch==2.9.1
+matplotlib==3.10.0
